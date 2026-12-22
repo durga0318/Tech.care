@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech.Care - Patient Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <h2>Tech.Care</h2>
+
+        <nav>
+            <span>Overview</span>
+            <span class="active">Patients</span>
+            <span>Schedule</span>
+            <span>Message</span>
+            <span>Transactions</span>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+
+        <!-- Patients Sidebar -->
+        <aside class="patients-panel">
+
+            <h2>Patients</h2>
+
+            <!-- Search Patients -->
+            <input
+                type="text"
+                id="patient-search"
+                placeholder="Search patients..."
+                autocomplete="off"
+            >
+
+            <div id="patient-list">
+                Loading patients...
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <section class="main-content">
+
+            <!-- Diagnosis History -->
+            <h2>Diagnosis History</h2>
+
+            <!-- Blood Pressure Chart -->
+            <div class="chart-card">
+
+                <h3>Blood Pressure</h3>
+
+                <p id="blood-pressure"></p>
+
+                <div class="chart-container">
+
+                    <canvas id="bloodPressureChart"></canvas>
+
+                </div>
+
+            </div>
+
+
+            <!-- Patient Vitals -->
+            <section class="vitals-section">
+
+                <h2>Patient Vitals</h2>
+
+                <div
+                    class="vitals-grid"
+                    id="vitals-grid">
+                </div>
+
+            </section>
+
+
+            <!-- Diagnostic List -->
+            <section class="diagnostic-section">
+
+                <h2>Diagnostic List</h2>
+
+                <div id="diagnosis-list">
+                    Loading diagnosis...
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- Patient Profile Sidebar -->
+        <aside class="profile-panel">
+
+            <div id="patient-profile">
+
+                Loading profile...
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
